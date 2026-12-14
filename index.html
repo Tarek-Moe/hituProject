@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- ضبط عرض الموقع على الموبايل والكمبيوتر -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HITU | جامعة حلوان التكنولوجية الدولية</title>
+  <!-- ربط ملف CSS والخط العربي -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header: الشعار وروابط التنقل -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <!-- صورة الشعار المطلوبة -->
+        <img class="brand-logo" src="assets/icon.jpeg" alt="شعار HITU"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <span class="brand-fallback">H</span>
+        <span><strong>HITU</strong><small>Helwan International Technological University</small></span>
+      </a>
+      <!-- زر القائمة الذي يظهر على الموبايل -->
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav">
+        <a class="nav-link active" href="#home">الرئيسية</a>
+        <a class="nav-link" href="#about">عن الجامعة</a>
+        <a class="nav-link" href="#departments">الأقسام</a>
+        <a class="nav-link" href="#admission">القبول</a>
+        <a class="nav-link" href="#fees">المصاريف</a>
+        <a class="nav-link" href="#contact">الموقع والتواصل</a>
+        <a class="nav-link" href="#gallery">معرض الصور</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME: صورة الجامعة خلفية للقسم والنص يظهر فوقها -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Helwan International Technological University</span>
+        <h1>مستقبلك يبدأ <span>بالتكنولوجيا</span></h1>
+        <p>جامعة تكنولوجية حكومية تجمع بين المعرفة الأكاديمية والتدريب العملي، وتساعد الطلاب على اكتساب المهارات
+          المطلوبة لسوق العمل.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#about">اكتشف الجامعة</a>
+          <a class="btn btn-outline" href="#departments">استكشف الأقسام</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- إحصائيات تجريبية حسب طلبك؛ غيّر الأرقام عند الحاجة -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <article class="stat-card"><strong>تعليم تطبيقي</strong><span>بيئة تعليمية تكنولوجية</span></article>
+        <article class="stat-card"><strong>7</strong><span>عدد البرامج والتخصصات</span></article>
+        <article class="stat-card"><strong>1,500+</strong><span>عدد الطلاب – رقم وهمي تجريبي</span></article>
+        <article class="stat-card"><strong>2022</strong><span>عام التأسيس الأولي</span></article>
+      </div>
+      <p class="demo-note">الأرقام التقديرية للتصميم وليست إحصائيات رسمية معتمدة.</p>
+    </section>
+
+    <!-- روابط مختصرة لباقي أجزاء الموقع -->
+    <section class="section quick-section">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Explore HITU</span>
+          <h2>اكتشف الجامعة</h2>
+          <p>كل المعلومات الأساسية التي تحتاج إليها في مكان واحد.</p>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card" href="#departments"><span>01</span>
+            <h3>الأقسام والتخصصات</h3>
+            <p>تعرف على البرامج التكنولوجية ومجالاتها.</p><b>اكتشف الأقسام ←</b>
+          </a>
+          <a class="quick-card" href="#admission"><span>02</span>
+            <h3>شروط القبول</h3>
+            <p>تعرف على الشهادات المقبولة وخطوات التقديم.</p><b>تفاصيل القبول ←</b>
+          </a>
+          <a class="quick-card" href="#fees"><span>03</span>
+            <h3>المصاريف الدراسية</h3>
+            <p>راجع الرسوم حسب المرحلة الدراسية.</p><b>عرض المصاريف ←</b>
+          </a>
+          <a class="quick-card" href="#contact"><span>04</span>
+            <h3>الموقع والتواصل</h3>
+            <p>بيانات التواصل ومكان إضافة الخريطة.</p><b>تواصل معنا ←</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT HITU -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">About HITU</span>
+          <h2>نبذة عن الجامعة</h2>
+        </div>
+        <div class="about-intro">
+          <div class="about-image"><img src="assets/uni.jpeg" alt="جامعة حلوان التكنولوجية الدولية"
+              onerror="this.src='assets/image-placeholder.svg'"></div>
+          <div class="about-text">
+            <h3>تعليم تكنولوجي يجمع بين الدراسة والتطبيق</h3>
+            <p>جامعة حلوان التكنولوجية الدولية <strong>(HITU)</strong> هي جامعة تكنولوجية حكومية متخصصة تابعة لوزارة
+              التعليم العالي والبحث العلمي، وتخضع لإشراف جامعة حلوان (جامعة العاصمة حالياً). تأسست الجامعة لتقديم نموذج
+              تعليمي تطبيقي متطور يدمج بين الدراسة الأكاديمية والتدريب العملي المكثف، ويربط الطلاب منذ سنوات الدراسة
+              الأولى بمتطلبات الثورة الصناعية الرابعة والتحول الرقمي.</p>
+            <p>تعتمد الجامعة نظام الدراسة التكنولوجي <strong>(2+2)</strong> من خلال الكلية التكنولوجية بالقاهرة (بمجمع
+              الأميرية التعليمي وفرع السواح)؛ حيث يحصل الطالب بعد عامين على درجة الدبلوم التكنولوجي فوق المتوسط، وبعد
+              أربع سنوات على درجة البكالوريوس التكنولوجي في سبعة تخصصات تطبيقية حديثة، مما يؤهل الخريجين للمنافسة في سوق
+              العمل المحلي والدولي.</p>
+            <div class="source-links"><a href="https://hitu.nbra.in/about" target="_blank" rel="noopener">المصدر
+                التعريفي</a><a href="https://eg.linkedin.com/company/helwan-international-technological-university"
+                target="_blank" rel="noopener">LinkedIn</a></div>
+          </div>
+        </div>
+
+        <!-- التسلسل الزمني لنشأة الجامعة وتطورها -->
+        <div class="subsection">
+          <div class="subsection-title"><span class="eyebrow">University History</span>
+            <h3>التاريخ والنشأة</h3>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item"><span class="timeline-date">أغسطس 2022</span>
+              <div>
+                <h4>التأسيس الأولي</h4>
+                <p>صدر قرار رئيس مجلس الوزراء رقم <strong>2722 لسنة 2022</strong> بإنشاء جامعة مصر التكنولوجية الدولية
+                  ككيان تكنولوجي مستقل يضم الكلية التكنولوجية بالقاهرة، تنفيذًا لاستراتيجية الدولة للتوسع في التعليم
+                  التكنولوجي وفق القانون رقم 72 لسنة 2019.</p>
+              </div>
+            </article>
+            <article class="timeline-item"><span class="timeline-date">نوفمبر 2024</span>
+              <div>
+                <h4>تعديل المسمى ونقل الإشراف</h4>
+                <p>صدر قرار رئيس مجلس الوزراء رقم <strong>3988 لسنة 2024</strong> بتعديل مسمى الجامعة ليصبح «جامعة حلوان
+                  التكنولوجية الدولية»، مع إخضاعها للإشراف الأكاديمي والإداري لجامعة حلوان لحين اكتمال هيكلها التنظيمي.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item"><span class="timeline-date">2025 – 2026</span>
+              <div>
+                <h4>التوسع والتطوير المؤسسي</h4>
+                <p>استمرار خطط تطوير الورش والمعامل والتعاون التدريبي وتحديث المقررات التكنولوجية، وفق المعلومات المقدمة
+                  للموقع.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- الرؤية والرسالة -->
+        <div class="vision-grid">
+          <article class="quote-card">
+            <h3>الرؤية</h3>
+            <p>أن تكون جامعة حلوان التكنولوجية الدولية رائدة في التعليم التكنولوجي التطبيقي على المستوى الإقليمي
+              والدولي، وأن تساهم في بناء جيل من المتخصصين القادرين على قيادة التحول الرقمي والتكنولوجي.</p>
+          </article>
+          <article class="quote-card">
+            <h3>الرسالة</h3>
+            <p>تقديم تعليم تكنولوجي تطبيقي عالي الجودة يجمع بين المعرفة النظرية والمهارات العملية، من خلال برامج
+              أكاديمية متطورة وشراكات صناعية فعالة، لتأهيل خريجين قادرين على المنافسة في سوق العمل المحلي والدولي.</p>
+          </article>
+        </div>
+
+        <!-- الأهداف والإمكانيات؛ نعرض ما ورد ونوضح ما يحتاج بيانات إضافية -->
+        <div class="subsection">
+          <div class="subsection-title"><span class="eyebrow">Goals & Facilities</span>
+            <h3>الأهداف والإمكانيات</h3>
+          </div>
+          <div class="goal-grid">
+            <article class="goal-card"><span>01</span>
+              <h4>سد الفجوة مع سوق العمل</h4>
+              <p>تخريج كوادر تقنية مؤهلة تمتلك المهارات التطبيقية اللازمة لقطاعات الصناعة وتكنولوجيا المعلومات.</p>
+            </article>
+            <article class="goal-card"><span>02</span>
+              <h4>التدريب العملي</h4>
+              <p>ربط الدراسة الأكاديمية بالتطبيق العملي والتدريب التكنولوجي.</p>
+            </article>
+            <article class="goal-card"><span>03</span>
+              <h4>الإمكانيات والخدمات</h4>
+              <p>يضاف وصف المعامل والورش والخدمات الطلابية بعد توفير بيانات رسمية مؤكدة.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DEPARTMENTS: الأقسام السبعة -->
+    <section class="section departments-section" id="departments">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Departments</span>
+          <h2>الأقسام والتخصصات</h2>
+          <p>سبعة تخصصات تكنولوجية تطبيقية وفق البيانات المقدمة.</p>
+        </div>
+        <div class="department-grid">
+          <article class="department-card"><span class="department-number">01</span>
+            <h3>تكنولوجيا الذكاء الاصطناعي</h3>
+            <p>يركز التخصص على تقنيات الذكاء الاصطناعي وتطبيقاتها في بناء الأنظمة الذكية وحل المشكلات.</p>
+            <div class="tag-row"><span>تكنولوجيا المعلومات</span><span>دبلوم / بكالوريوس</span></div>
+          </article>
+          <article class="department-card"><span class="department-number">02</span>
+            <h3>تكنولوجيا الأمن السيبراني</h3>
+            <p>يهتم بحماية الأنظمة والشبكات والبيانات والتعرف على المخاطر والتهديدات الرقمية.</p>
+            <div class="tag-row"><span>تكنولوجيا المعلومات</span><span>دبلوم / بكالوريوس</span></div>
+          </article>
+          <article class="department-card"><span class="department-number">03</span>
+            <h3>تكنولوجيا علوم البيانات</h3>
+            <p>يركز على تنظيم البيانات وتحليلها واستخلاص المعلومات التي تدعم اتخاذ القرار.</p>
+            <div class="tag-row"><span>تكنولوجيا المعلومات</span><span>دبلوم / بكالوريوس</span></div>
+          </article>
+          <article class="department-card"><span class="department-number">04</span>
+            <h3>تكنولوجيا الميكاترونكس</h3>
+            <p>يجمع بين الميكانيكا والإلكترونيات والتحكم والبرمجة في تصميم وتشغيل الأنظمة.</p>
+            <div class="tag-row"><span>الهندسي والصناعي</span><span>دبلوم / بكالوريوس</span></div>
+          </article>
+          <article class="department-card"><span class="department-number">05</span>
+            <h3>تكنولوجيا الأوتوترونكس</h3>
+            <p>يرتبط بتكنولوجيا السيارات وأنظمتها الميكانيكية والكهربائية والإلكترونية الحديثة.</p>
+            <div class="tag-row"><span>الهندسي والصناعي</span><span>دبلوم / بكالوريوس</span></div>
+          </article>
+          <article class="department-card"><span class="department-number">06</span>
+            <h3>تكنولوجيا التحكم في الآليات الصناعية</h3>
+            <p>يركز على أتمتة المصانع وأنظمة القياس والتحكم وتشغيل المعدات الصناعية الحديثة باستخدام تقنيات التحكم
+              الرقمي.</p>
+            <div class="detail-list"><b>المهارات المكتسبة</b>
+              <p>تصميم دوائر التحكم الآلي، معايرة أجهزة القياس، وإدارة أنظمة التشغيل الصناعي (SCADA).</p><b>مجالات
+                العمل</b>
+              <p>أخصائي تحكم وأتمتة صناعية، وتشغيل وصيانة في المصانع ومحطات الطاقة.</p>
+            </div>
+            <div class="tag-row"><span>الهندسي والصناعي</span><span>دبلوم / بكالوريوس</span></div>
+          </article>
+          <article class="department-card"><span class="department-number">07</span>
+            <h3>تكنولوجيا تصنيع وتصميم الملابس الجاهزة</h3>
+            <p>يدمج بين التصميم الرقمي للأزياء وتقنيات القص والتصنيع الآلي وإدارة خطوط الإنتاج.</p>
+            <div class="detail-list"><b>المهارات المكتسبة</b>
+              <p>التصميم بمساعدة الحاسب (CAD/CAM)، تخطيط وإدارة خطوط الإنتاج، ومراقبة الجودة الصناعية.</p><b>مجالات
+                العمل</b>
+              <p>مصمم أزياء تقني، مدير إنتاج في مصانع الملابس، وأخصائي ضبط جودة.</p>
+            </div>
+            <div class="tag-row"><span>تكنولوجيا الصناعات</span><span>دبلوم / بكالوريوس</span></div>
+          </article>
+        </div>
+
+        <!-- جدول بيانات الشهادات والدرجات العلمية لكل تخصص -->
+        <div class="subsection" id="department-table">
+          <div class="subsection-title"><span class="eyebrow">Programs Summary</span>
+            <h3>جدول ملخص الأقسام والدرجات العلمية</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>القسم التكنولوجي</th>
+                  <th>القطاع</th>
+                  <th>الشهادات المقبولة</th>
+                  <th>الدرجة العلمية</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>الذكاء الاصطناعي</td>
+                  <td>تكنولوجيا المعلومات</td>
+                  <td>ثانوية عامة (علمي) / دبلوم فني صناعي (حاسبات وإلكترونيات)</td>
+                  <td>دبلوم سنتان / بكالوريوس 4 سنوات</td>
+                </tr>
+                <tr>
+                  <td>الأمن السيبراني</td>
+                  <td>تكنولوجيا المعلومات</td>
+                  <td>ثانوية عامة (علمي) / دبلوم فني صناعي (حاسبات وإلكترونيات)</td>
+                  <td>دبلوم سنتان / بكالوريوس 4 سنوات</td>
+                </tr>
+                <tr>
+                  <td>علوم البيانات</td>
+                  <td>تكنولوجيا المعلومات</td>
+                  <td>ثانوية عامة (علمي) / دبلوم فني صناعي (حاسبات وإلكترونيات)</td>
+                  <td>دبلوم سنتان / بكالوريوس 4 سنوات</td>
+                </tr>
+                <tr>
+                  <td>الميكاترونكس</td>
+                  <td>الهندسي والصناعي</td>
+                  <td>ثانوية عامة (علمي رياضة) / دبلوم صناعي (ميكانيكا وكهرباء)</td>
+                  <td>دبلوم سنتان / بكالوريوس 4 سنوات</td>
+                </tr>
+                <tr>
+                  <td>الأوتوترونكس</td>
+                  <td>الهندسي والصناعي</td>
+                  <td>ثانوية عامة (علمي رياضة) / دبلوم صناعي (سيارات وميكانيكا)</td>
+                  <td>دبلوم سنتان / بكالوريوس 4 سنوات</td>
+                </tr>
+                <tr>
+                  <td>التحكم في الآليات الصناعية</td>
+                  <td>الهندسي والصناعي</td>
+                  <td>ثانوية عامة (علمي رياضة) / دبلوم صناعي (كهرباء وإلكترونيات)</td>
+                  <td>دبلوم سنتان / بكالوريوس 4 سنوات</td>
+                </tr>
+                <tr>
+                  <td>تصنيع وتصميم الملابس</td>
+                  <td>تكنولوجيا الصناعات</td>
+                  <td>ثانوية عامة (علمي) / دبلوم صناعي (ملابس جاهزة ونسيج)</td>
+                  <td>دبلوم سنتان / بكالوريوس 4 سنوات</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ADMISSION -->
+    <section class="section admission-section" id="admission">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Admission</span>
+          <h2>شروط القبول والتقديم</h2>
+          <p>تخضع عملية القبول للقواعد والضوابط المعتمدة من الجهات المختصة بوزارة التعليم العالي.</p>
+        </div>
+        <div class="admission-intro">
+          <h3>الشهادات المقبولة</h3>
+          <p>الحصول على شهادة الثانوية العامة المصرية (الشعبة العلمية: علمي رياضة أو علمي علوم وفقًا لمتطلبات كل
+            برنامج)، أو شهادة الدبلومات الفنية الصناعية المعتمدة (نظام 3 سنوات أو 5 سنوات)، أو المعاهد الفنية المتوسطة.
+          </p>
+          <h3>آلية الترشيح</h3>
+          <p>يتم التقديم والترشيح عبر موقع التنسيق الإلكتروني التابع لوزارة التعليم العالي.</p>
+          <a class="btn btn-primary" href="https://tansik.digital.gov.eg/" target="_blank" rel="noopener">موقع التنسيق
+            الإلكتروني</a>
+        </div>
+        <div class="subsection">
+          <div class="subsection-title"><span class="eyebrow">Application Steps</span>
+            <h3>خطوات التقديم للطلاب الجدد</h3>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card"><span>01</span>
+              <h4>تسجيل الرغبات</h4>
+              <p>الدخول إلى بوابة التنسيق خلال المرحلة المخصصة للشهادة واختيار جامعة حلوان التكنولوجية الدولية.</p><a
+                href="https://tansik.egypt.gov.eg/application/" target="_blank" rel="noopener">بوابة التنسيق ←</a>
+            </article>
+            <article class="step-card"><span>02</span>
+              <h4>طباعة بطاقة الترشيح</h4>
+              <p>انتظار إعلان نتيجة التنسيق ثم طباعة بطاقة الترشيح النهائية.</p>
+            </article>
+            <article class="step-card"><span>03</span>
+              <h4>سداد المصروفات</h4>
+              <p>مراجعة تعليمات السداد من إدارة شؤون الطلاب واستخدام وسيلة الدفع المعتمدة.</p>
+            </article>
+            <article class="step-card"><span>04</span>
+              <h4>تقديم الملف والكشف الطبي</h4>
+              <p>تسليم المستندات المطلوبة وإتمام إجراءات الكشف الطبي والقيد.</p>
+            </article>
+          </div>
+        </div>
+        <div class="documents-box">
+          <h3>الأوراق المطلوبة واستكمال الملف</h3>
+          <p>تتضمن البيانات المقدمة إيصال سداد المصروفات وحافظة مستندات (دوسيه). يجب مراجعة إعلان القبول السنوي أو شؤون
+            الطلاب لمعرفة القائمة النهائية، مثل أصول الشهادات والصور الشخصية وأي مستندات إضافية.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TUITION FEES -->
+    <section class="section fees-section" id="fees">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Tuition Fees</span>
+          <h2>المصروفات الدراسية والرسوم</h2>
+          <p>المبالغ حسب البيانات المقدمة للعام الجامعي 2026 / 2027.</p>
+        </div>
+        <div class="fee-highlight"><span>العام الجامعي 2026 / 2027</span><strong>15,000 – 20,000
+            جنيه</strong><small>المصروفات السنوية حسب الفرقة الدراسية</small></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>المرحلة الدراسية</th>
+                <th>الفرقة</th>
+                <th>المصروفات السنوية</th>
+                <th>الدرجة العلمية</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>المرحلة الأولى</td>
+                <td>الأولى</td>
+                <td class="price">15,000 جنيه</td>
+                <td>الدبلوم التكنولوجي فوق المتوسط</td>
+              </tr>
+              <tr>
+                <td>المرحلة الأولى</td>
+                <td>الثانية</td>
+                <td class="price">15,000 جنيه</td>
+                <td>الدبلوم التكنولوجي فوق المتوسط</td>
+              </tr>
+              <tr>
+                <td>المرحلة الثانية</td>
+                <td>الثالثة</td>
+                <td class="price">20,000 جنيه</td>
+                <td>البكالوريوس التكنولوجي</td>
+              </tr>
+              <tr>
+                <td>المرحلة الثانية</td>
+                <td>الرابعة</td>
+                <td class="price">20,000 جنيه</td>
+                <td>البكالوريوس التكنولوجي</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="subsection">
+          <div class="subsection-title"><span class="eyebrow">Additional Fees</span>
+            <h3>ضوابط ورسوم إضافية</h3>
+          </div>
+          <div class="fee-notes">
+            <article>
+              <h4>توحيد المصروفات</h4>
+              <p>وفق البيانات المقدمة، المصروفات موحدة لجميع الأقسام والتخصصات السبعة.</p>
+            </article>
+            <article>
+              <h4>الرسوم الإدارية والخدمات</h4>
+              <p>قد تضاف رسوم تحدد سنويًا، وقد تشمل الكشف الطبي والبطاقة الجامعية والتأمين الصحي والتدريب الميداني أو
+                المعامل العملية.</p>
+            </article>
+            <article>
+              <h4>الطلاب الوافدون</h4>
+              <p>تحدد رسوم الطلاب غير المصريين وفق الضوابط المالية المعتمدة من الجهات المختصة.</p>
+            </article>
+          </div>
+        </div>
+        <div class="subsection">
+          <div class="subsection-title"><span class="eyebrow">Payment Method</span>
+            <h3>خطوات وآلية سداد المصروفات</h3>
+          </div>
+          <ol class="payment-list">
+            <li><strong>الحصول على كود الدفع:</strong> مراجعة إدارة شؤون الطلاب للحصول على كود السداد الإلكتروني.</li>
+            <li><strong>السداد عبر المنافذ المعتمدة:</strong> استخدام كود الطالب من خلال منافذ الدفع الإلكتروني التي
+              تحددها الجامعة.</li>
+            <li><strong>إرفاق إيصال السداد:</strong> الاحتفاظ بإيصال الدفع وتقديمه ضمن ملف التقديم أو القيد حسب
+              التعليمات.</li>
+          </ol>
+        </div>
+        <p class="warning-note">تنبيه: المصروفات وشروط الدفع قد تتغير بقرارات سنوية. راجع إعلان الجامعة أو شؤون الطلاب
+          قبل السداد.</p>
+      </div>
+    </section>
+
+    <!-- 6. LOCATION & CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Location & Contact</span>
+          <h2>الموقع والتواصل</h2>
+          <p>بيانات العنوان والهاتف والخريطة تحتاج إلى استكمال بالبيانات الرسمية.</p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card"><span class="contact-symbol">⌖</span>
+            <h3>عنوان الجامعة</h3>
+            <p>الكلية التكنولوجية بالقاهرة – مجمع الأميرية التعليمي وفرع السواح، وفق البيانات المقدمة. أضف العنوان
+              التفصيلي المعتمد لكل مقر.</p>
+          </article>
+          <article class="contact-card"><span class="contact-symbol">☎</span>
+            <h3>التواصل الهاتفي</h3>
+            <p>رقم الهاتف: 0225569061  .</p> 
+            <p>البريد الإلكتروني:   HITU.Test@gamil.com.</p>
+          </article>
+          <article class="contact-card"><span class="contact-symbol">◎</span>
+            <h3>صفحات الجامعة</h3>
+            <div class="social-links"><a
+                href="https://www.facebook.com/Helwan.International.Technological.University.777/" target="_blank"
+                rel="noopener">Facebook</a><a
+                href="https://eg.linkedin.com/company/helwan-international-technological-university" target="_blank"
+                rel="noopener">LinkedIn</a></div>
+          </article>
+        </div> 
+        <!-- ضع هنا كود Google Maps Embed بعد تحديد المقر الصحيح -->
+        <div class="map-placeholder"><a href="https://maps.app.goo.gl/9sKK1qUCcxTFiRwU8">مكان الجامعة</a></div>
+      </div>
+    </section> 
+  
+
+    <!-- 7. GALLERY: أسماء الصور التي ذكرتها -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">Gallery</span>
+          <h2>معرض صور الجامعة</h2>
+          
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item"><img src="assets/i1.jpeg" alt="صورة من الجامعة"
+              onerror="this.src='assets/image-placeholder.svg'">
+          </figure>
+          <figure class="gallery-item"><img src="assets/i2.jpeg" alt="صورة من أنشطة الجامعة"
+              onerror="this.src='assets/image-placeholder.svg'">
+          </figure>
+          <figure class="gallery-item"><img src="assets/icon2.jpeg" alt="صورة إضافية للجامعة"
+              onerror="this.src='assets/image-placeholder.svg'">
+          </figure>
+          <figure class="gallery-item"><img src="assets/i4.jpeg" alt="مبنى الجامعة"
+              onerror="this.src='assets/image-placeholder.svg'">
+          </figure> 
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: اسم الجامعة وسنة حقوق النشر -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>HITU</strong>
+        <p>جامعة حلوان التكنولوجية الدولية</p>
+      </div><a href="#home">العودة إلى أعلى الصفحة ↑</a><small>© <span id="currentYear"></span> HITU</small>
+    </div>
+  </footer>
+  <!-- ربط ملف JavaScript بعد عناصر الصفحة -->
+  <script src="script.js"></script>
+</body>
+
+</html>
